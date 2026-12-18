@@ -32,10 +32,8 @@ After a connection has been made, both programs will print that a connection has
 
 ### To-Do
 - Add more commands for diagnostic
-- Add multithreading (Should be done when everything else is perfect)
+- Add multi threading (Should be done when everything else is perfect)
 - Add a log, both for the commands that are sent to the server and for the server itself, save to file
-- Break main in both programs into seperate functions for sending, menu control, and connecting
+- Break main in both programs into separate functions for sending, menu control, and connecting
 
 I will add to this as I see fit. Right now, this is just a fun project that I am working on for self-education purposes.
-
-Let it be known that I am also using this project as an opportunity to better learn Git/Github and version control concepts. Please be patient if this repo is not to best practice.
